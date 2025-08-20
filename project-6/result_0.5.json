@@ -1,0 +1,1 @@
+{"TaxRate":0.5,"InputPrices":[10,12,14,14],"TaxIncludedPrices":{"10.00":15,"12.00":18,"14.00":21},"IOManager":{"InputPath":"prices.txt","OutputPath":"result_0.5.json"}}
