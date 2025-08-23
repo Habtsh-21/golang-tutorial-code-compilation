@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 	"os"
+	"time"
 )
 
 type Filemanager struct {
@@ -18,7 +19,7 @@ func (fm Filemanager) ReadFile() ([]string, error) {
 	if err != nil {
 		return nil, errors.New("couldn't Open the file")
 	}
-
+    time.Sleep(3 * time.Second)
 	scanner := bufio.NewScanner(file)
 	var results []string
 
