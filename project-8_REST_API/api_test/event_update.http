@@ -1,0 +1,11 @@
+
+PUT http://localhost:8080/events/4
+content-type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRleHQxMEBnbWFpbC5jb20iLCJleHAiOjE3NTYyMzk1MTcsInVzZXJJZCI6MTB9.dHd98EDaEvrWMaW4Mm1ideOv4E1lEB9I9LU5G1OLFS8
+
+{
+    "Name": " updated by user 10 School party",
+    "Description": " updated 1 AASTU  final year party",
+    "Location": "updated 1 address addis ababa aastu campus",
+    "Date": "2025-08-23T14:35:47.000Z"
+}

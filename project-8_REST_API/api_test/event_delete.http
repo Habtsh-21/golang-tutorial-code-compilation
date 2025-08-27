@@ -1,0 +1,2 @@
+DELETE http://localhost:8080/events/4
+Authorization:  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRleHQxMUBnbWFpbC5jb20iLCJleHAiOjE3NTYyMzk1NzUsInVzZXJJZCI6MTF9.Qh4VPNB76EjK9m7tu6hJw7YqVcb1kXNt5iyPwBtY3Ak 

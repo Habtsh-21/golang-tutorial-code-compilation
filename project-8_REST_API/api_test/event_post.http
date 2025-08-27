@@ -1,0 +1,15 @@
+DELETE   http://localhost:8080/events/1/register
+content-type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRleHQyQGdtYWlsLmNvbSIsImV4cCI6MTc1NjMwNzMxOSwidXNlcklkIjoyfQ.XrMrPKg6rKRbWtBYOO4x_eDFiMWg1J6g2pYx4R9dCg4
+
+# {
+#     "Name": " user 2 School party",
+#     "Description": " AASTU  final year party",
+#     "Location": " address addis ababa aastu campus",
+#     "Date": "2025-08-23T14:35:47.000Z"
+# } 
+
+
+
+user1 = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRleHQxQGdtYWlsLmNvbSIsImV4cCI6MTc1NjMwNzAwMiwidXNlcklkIjoxfQ.BP3rM6zi5bLO0rXVwqYHKm3NQ1JjmNtnAB9pNXmBNAg
+user2 = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRleHQyQGdtYWlsLmNvbSIsImV4cCI6MTc1NjMwNzMxOSwidXNlcklkIjoyfQ.XrMrPKg6rKRbWtBYOO4x_eDFiMWg1J6g2pYx4R9dCg4
